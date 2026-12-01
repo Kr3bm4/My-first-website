@@ -2,31 +2,33 @@
     "6956": {
         "name": "Masný růžek",
         "items": [
-            "0, 25l  Pórková s bramborem a julliene zeleninou — 30 Kč",
-            "0, 25l Drůbeží vývar  s masem, kořenovou zeleninou a libečkovým kapáním — 30 Kč",
-            "150g Chilli con carne z vepřového  masa s červenou fazolí, kukuřicí, americké brambory — 169 Kč",
-            "120g Smažený sýr  Blaťácké zlato, vařené brambory s petrželkou, domácí tatarská omáčka — 169 Kč",
-            "150g Kuřecí stehenní závitek plněný parmskou šunkou, sušenými rajčaty a pestem z  Medvědího česneku, šťouchané brambory — 169 Kč",
-            "140g Pečená vepřová panenka balená ve slanině, pečené brambůrky Grenaille, omáčka z modrého  sýru — 179 Kč",
-            "140g Jack Daniels´Burger, vyzrálé hovězí maso, anglická slanina, Jack  Daniels´ Smooth BBQ, cheddar, rajče, salát, červená cibule, steakové hranolky, salát coleslaw — 189 Kč",
-            "350g Boloňské  lasagne zapečené sýrem mozzarella, bazalková omáčka — 169 Kč"
+            "0, 25l Italská  polévka Minestrone — 30 Kč",
+            "0, 25l  Drůbeží vývar s masem, kořenovou zeleninou a libečkovým kapáním — 30 Kč",
+            "300g Krakonošův řízek (vepřová  kotleta v bramboráku), salát Coleslaw — 169 Kč",
+            "150g Jemně pikantní  krůtí směs s čerstvou zeleninou a jalape?o papričkami, jasmínová rýže — 169 Kč",
+            "150g Grilované  vepřové biftečky s houbovou omáčkou, restovaná růžičková kapusta, smažené bramborové krokety — 169 Kč",
+            "140g Pašerácký kuřecí steak se sázeným  vejcem a šunkou, omáčka z pečené cibule, steakové hranolky — 179 Kč",
+            "130g Grilovaný losos na olivovém oleji, cizrnové  pyré, blanšírovaná brokolice, citrónová omáčka — 199 Kč",
+            "350g Boloňské lasagne zapečené sýrem mozzarella, bazalková omáčka — 169 Kč"
         ]
     },
     "4108": {
         "name": "Veg8 Cafe",
         "items": [
-            "Pro tento den nebylo zadáno menu. — 40 Kč"
+            "Boršč s  rostlinnou smetanou 9 — 40 Kč",
+            "Hlíva  na paprice a červeno-čočkové těstoviny — 130 Kč",
+            "Butter Chicken\" z máslové dýně a  seitanu s jasmínovou rýží 6 — 150 Kč"
         ]
     },
     "8722": {
         "name": "Deli-Tree",
         "items": [
-            "🍵 Kuřecí vývar – nudle,  kořenová zelenina, kuřecí maso 1 3 9 — 49 Kč",
-            "🍵  Krém z pečené zeleniny – krutony 1 7 — 49 Kč",
-            "🔸 Fish & Chips – smažená treska  v pivním těstíčku, hranolky, tatarka, mačkaný hrášek 1 3 4 10 — 219 Kč",
-            "🔸 Hovězí znojemská – z pomalu  taženého hovězího krku, jasmínová rýže, okurka, křupavá cibulka 1 9 10 — 219 Kč",
-            "🔸 Kuřecí špízy  Tandoori – kuřecí prso marinované v tandori koření, brambory grenaille s kurkumou, římským kmínem a koriandrem, citronový jogurt, mango chutney 7 — 199 Kč",
-            "🔸 Pomalu pečená vepřová krkovice – salát z bílých  fazolí, šťouchané brambory se smetanou, cibulí a slaninou 7 10 — 189 Kč",
+            "🍵 Kuřecí vývar –  nudle, kořenová zelenina, kuřecí maso 1 3 9 — 49 Kč",
+            "🍵 Krém z pečené  zeleniny – krutony 1 7 — 49 Kč",
+            "🔸  Fish & Chips – smažená treska v pivním těstíčku, hranolky, tatarka, mačkaný hrášek 1 3 4 10 — 219 Kč",
+            "🔸 Hovězí znojemská – z pomalu taženého hovězího krku, jasmínová rýže, okurka, křupavá cibulka 1 9 10 — 219 Kč",
+            "🔸 Kuřecí špízy Tandoori – kuřecí prso marinované v  tandori koření, brambory grenaille s kurkumou, římským kmínem a koriandrem, citronový jogurt, mango chutney 7 — 199 Kč",
+            "🔸 Pomalu pečená vepřová krkovice – salát z bílých fazolí, šťouchané brambory se smetanou, cibulí a  slaninou 7 10 — 189 Kč",
             "🔸 Mac & Cheese – zapékané těstoviny, cheddar, mozzarella,  Grana Padano, mix listových salátů 1 7 — 179 Kč"
         ]
     },
@@ -37,10 +39,10 @@
     "sargam": {
         "name": "Sargam 2",
         "items": [
-            "tomato soup ≅ cerstvy rajcata maslo s smetana s tradicny polevka — 45 Kč",
-            "mix vegitable ≅ michani zelenina s tredicny curry omacka — 150 Kč",
-            "butter chicken ≅ kureci maso maslo smetana s tradicny butter omacka — 150 Kč",
-            "chicken tikka ≅ grilovany kureci maso na tandoor s velmy paliva omacka — 150 Kč"
+            "chicken soup ≅ kureci  cesnek ,maslo s indicky kureni s polevka — 45 Kč",
+            "dal makhni ≅ indicky cocka s maslo a dtradicny curry omacka — 150 Kč",
+            "chicken korma ≅ kureci maso kesu kokos a tradicny korma omacka — 150 Kč",
+            "chicken vindalu ≅ kureci prsa cesnek zazvor rajcata s velmi palivy curry omacka — 150 Kč"
         ]
     }
 }
