@@ -2,21 +2,20 @@
     "6956": {
         "name": "Masný růžek",
         "items": [
-            "0, 25l Gulášová polévka s bramborem — 30 Kč",
+            "0, 25l Cibulová krémová polévka, chlebové krutony — 30 Kč",
             "0, 25l Moravská česnečka s vejcem, praženou šunkou a bramborem, chlebové krutony — 30 Kč",
-            "180g Anglická vepřová játra, opékané brambory, tatarská omáčka — 169 Kč",
-            "130g Cordon-Bleu (smažená kuřecí kapsa plněná šunkou a sýrem), máslová bramborová kaše se smaženou cibulkou, okurkový salát — 169 Kč",
-            "150g Filovaná vepřová panenka Sous-Vide, smetanová omáčka z lišek, steakové hranolky — 179 Kč",
-            "150g Kuřecí steak na grilu restované fazolové lusky s anglickou slaninou, omáčka demi glace, šťouchané brambory — 179 Kč",
-            "120g Poke bowl s lososem, nakladanou zeleninou, Wakame, sushi rýže, bylinkový dresing — 199 Kč",
+            "150g Mleté biftečky se sázeným vejcem a šunkou, silná masová šťáva, steakové hranolky — 169 Kč",
+            "300g Italské těstoviny penne s omáčkou quattro formaggi a kuřecími kousky, rukola — 169 Kč",
+            "200g Smažené řízkové duo (vepřová kotleta, kuřecí prsa), štouchané brambory s jarní cibulkou, česnekem a majoránkou, tatarská omáčka — 179 Kč",
+            "160g Dřevorubecký steak z krkovičky na grilu, zapečený červenou cibulí a nivou, smažené hranolky, silná masová šťáva z pečeného česneku — 179 Kč",
+            "130g Svratecký guláš z výzrálého hovězího masa, čerstvé žampiony, paprika, červená cibulka, domácí bramboráčky — 199 Kč",
             "200g Vyzrálý hovězí Rump steak Uruguay, pepřová omáčka,  americké brambory — 239 Kč"
         ]
     },
     "4108": {
         "name": "Veg8 Cafe",
         "items": [
-            "Hrachová s mrkví — 40 Kč",
-            "Vánoční fazolový řízek a jemný bramborový salát 6 9 10 — 130 Kč"
+            "Zpátky jsem 4. 1. 2027 — 40 Kč"
         ]
     },
     "8722": {
@@ -37,10 +36,10 @@
     "sargam": {
         "name": "Sargam 2",
         "items": [
-            "chicken soup ≅ kureci  cesnek ,maslo s indicky kureni s polevka — 45 Kč",
-            "dal makhni ≅ indicky cocka s maslo a dtradicny curry omacka — 150 Kč",
-            "chicken korma ≅ kureci maso kesu kokos a tradicny korma omacka — 150 Kč",
-            "chicken vindalu ≅ kureci prsa cesnek zazvor rajcata s velmi palivy curry omacka — 150 Kč"
+            "fazolova polevka ≅ cerveny fazole maslo zazvor a trtadicny polevka — 45 Kč",
+            "chicken mango ≅ kureci maso a mango s tredicny nepalivy omacka — 150 Kč",
+            "chicken madras ≅ kureci maso rajcata maslo smetana s tradicny paliva omacka — 150 Kč",
+            "vez jalfrezi ≅ cibule paprika brmbory a tradicny nepalivz omacka — 150 Kč"
         ]
     }
 }
