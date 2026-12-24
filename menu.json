@@ -2,14 +2,7 @@
     "6956": {
         "name": "Masný růžek",
         "items": [
-            "0, 25l Cibulová krémová polévka, chlebové krutony — 30 Kč",
-            "0, 25l Moravská česnečka s vejcem, praženou šunkou a bramborem, chlebové krutony — 30 Kč",
-            "150g Mleté biftečky se sázeným vejcem a šunkou, silná masová šťáva, steakové hranolky — 169 Kč",
-            "300g Italské těstoviny penne s omáčkou quattro formaggi a kuřecími kousky, rukola — 169 Kč",
-            "200g Smažené řízkové duo (vepřová kotleta, kuřecí prsa), štouchané brambory s jarní cibulkou, česnekem a majoránkou, tatarská omáčka — 179 Kč",
-            "160g Dřevorubecký steak z krkovičky na grilu, zapečený červenou cibulí a nivou, smažené hranolky, silná masová šťáva z pečeného česneku — 179 Kč",
-            "130g Svratecký guláš z výzrálého hovězího masa, čerstvé žampiony, paprika, červená cibulka, domácí bramboráčky — 199 Kč",
-            "200g Vyzrálý hovězí Rump steak Uruguay, pepřová omáčka,  americké brambory — 239 Kč"
+            "Pro tento den nebylo zadáno menu. — "
         ]
     },
     "4108": {
@@ -21,12 +14,7 @@
     "8722": {
         "name": "Deli-Tree",
         "items": [
-            "? Česnekový krém – krutony 1 7 — 49 Kč",
-            "? Kuřecí vývar – nudle, kořenová zelenina, kuřecí maso 1 3 9 — 49 Kč",
-            "? Smažený telecí řízek – vídeňský bramborový salát, nakládaná červená cibule, polníček 1 3 7 10 — 239 Kč",
-            "? Kuřecí Tikka Masala – marinované kuřecí prso v jemně pikantní rajčatovo-smetanové omáčce s indickým kořením, jasmínová rýže, okurkovo-mrkvový salátek s limetou a koriandrem 7 — 199 Kč",
-            "? Veggie koprovka – jemná smetanovo-koprová omáčka, pečené brambory grenaille, restované žampiony, vejce, čerstvý kopr 1 3 7 — 189 Kč",
-            "? Linguine Cacio e Pepe s guanciale – semolinové těstoviny, jemná sýrová omáčka z ovčího sýra Pecorino Romano, čerstvě mletý černý pepř, křupavé guanciale (slanina z vepřových líček) 1 7 — 179 Kč"
+            "Pro tento den nebylo zadáno menu. — "
         ]
     },
     "annapurna": {
@@ -36,10 +24,10 @@
     "sargam": {
         "name": "Sargam 2",
         "items": [
-            "fazolova polevka ≅ cerveny fazole maslo zazvor a trtadicny polevka — 45 Kč",
-            "chicken mango ≅ kureci maso a mango s tredicny nepalivy omacka — 150 Kč",
-            "chicken madras ≅ kureci maso rajcata maslo smetana s tradicny paliva omacka — 150 Kč",
-            "vez jalfrezi ≅ cibule paprika brmbory a tradicny nepalivz omacka — 150 Kč"
+            "dal soup ≅ cocka cesnek zazvor s polevka — 45 Kč",
+            "palak paneer ≅ spenat s indicky syr s tradicny spenatova omacka — 150 Kč",
+            "chicken curry ≅ kureci prsa cesnek zazvor s tradicny curry omacka — 150 Kč",
+            "musterd tikka ≅ grilovany kureci maso s musterd omacka s velmi ostri omacka — 150 Kč"
         ]
     }
 }
