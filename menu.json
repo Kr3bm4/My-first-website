@@ -1,32 +1,40 @@
 {
     "6956": {
-        "name": "Weekend",
+        "name": "Masný růžek",
         "items": [
-            "Menu's not checked on weekends — "
+            "0, 25l Italská polévka s těstovinou a bazalkovým olejem — 30 Kč",
+            "0, 25l Hovězí vývar s kořenovou zeleninou, masem a nudlemi — 30 Kč",
+            "120g Smažený sýr se šunkou, vařené brambory s máslem a pažitkou, domácí tatarská omáčka — 169 Kč",
+            "130g Steak z vepřové kotlety, kukuřičné pyré s parmazánem, gratinované brambory — 169 Kč",
+            "150g Přírodní kuřecí kapsa s hermelínem a anglickou slaninou, omáčka z Francouzské hořčice, smažené bramborové krokety — 169 Kč",
+            "180g Filovaná kachní prsa, smetanový špenát, restované bramborové noky — 179 Kč",
+            "150g Jalapenos cheese burger, vyzrálé hovězí maso, jalapeňos papričky, chilli majonéza, pečená anglická slanina, sýr Cheddar, rucola, smažené hranolky — 189 Kč",
+            "250g Domácí bramborové knedlíky plněné uzeným masem, kysané zelí s ořechy a slaninou — 169 Kč"
         ]
     },
     "4108": {
-        "name": "Weekend",
+        "name": "Veg8 Cafe",
         "items": [
-            "Menu's not checked on weekends — "
+            "Zpátky jsem 4. 1. 2027 — 40 Kč"
         ]
     },
     "8722": {
-        "name": "Weekend",
+        "name": "Deli-Tree",
         "items": [
-            "Menu's not checked on weekends — "
+            "Pro tento den nebylo zadáno menu. — "
         ]
     },
     "annapurna": {
-        "name": "Weekend",
-        "items": [
-            "Menu's not checked on weekends — "
-        ]
+        "name": "Annapurna",
+        "items": []
     },
     "sargam": {
-        "name": "Weekend",
+        "name": "Sargam 2",
         "items": [
-            "Menu's not checked on weekends — "
+            "tomato soup ≅ cerstvy rajcata maslo s smetana s tradicny polevka — 45 Kč",
+            "mix vegitable ≅ michani zelenina s tredicny curry omacka — 150 Kč",
+            "butter chicken ≅ kureci maso maslo smetana s tradicny butter omacka — 150 Kč",
+            "chicken tikka ≅ grilovany kureci maso na tandoor s velmy paliva omacka — 150 Kč"
         ]
     }
 }
