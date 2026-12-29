@@ -2,13 +2,13 @@
     "6956": {
         "name": "Masný růžek",
         "items": [
-            "0, 25l Italská polévka s těstovinou a bazalkovým olejem — 30 Kč",
+            "0, 25l Česnekový krém s krutony — 30 Kč",
             "0, 25l Hovězí vývar s kořenovou zeleninou, masem a nudlemi — 30 Kč",
-            "120g Smažený sýr se šunkou, vařené brambory s máslem a pažitkou, domácí tatarská omáčka — 169 Kč",
-            "130g Steak z vepřové kotlety, kukuřičné pyré s parmazánem, gratinované brambory — 169 Kč",
-            "150g Přírodní kuřecí kapsa s hermelínem a anglickou slaninou, omáčka z Francouzské hořčice, smažené bramborové krokety — 169 Kč",
-            "180g Filovaná kachní prsa, smetanový špenát, restované bramborové noky — 179 Kč",
-            "150g Jalapenos cheese burger, vyzrálé hovězí maso, jalapeňos papričky, chilli majonéza, pečená anglická slanina, sýr Cheddar, rucola, smažené hranolky — 189 Kč",
+            "130g Kuřecí KUNG PAO, restované čínské nudle — 169 Kč",
+            "140g Smažené česnekové řízečky z vepřové panenky balené v Panko strouhance, bramborová kaše, okurkový salát — 179 Kč",
+            "130g Steak z vepřové krkovice se šunkou a sázeným vejcem, pečené bramborové půlky, sýrová omáčka — 169 Kč",
+            "150g Kuřecí steak, zeleninové ragů \"\"Ciambotta\"\", pečené brambory Grenaille — 169 Kč",
+            "120g Anglický roastbeef, pečená kořenová zelenina s rozmarýnem, steakové hranolky, dip z dijonské hořčice a medu — 199 Kč",
             "250g Domácí bramborové knedlíky plněné uzeným masem, kysané zelí s ořechy a slaninou — 169 Kč"
         ]
     },
@@ -31,10 +31,10 @@
     "sargam": {
         "name": "Sargam 2",
         "items": [
-            "tomato soup ≅ cerstvy rajcata maslo s smetana s tradicny polevka — 45 Kč",
-            "mix vegitable ≅ michani zelenina s tredicny curry omacka — 150 Kč",
-            "butter chicken ≅ kureci maso maslo smetana s tradicny butter omacka — 150 Kč",
-            "chicken tikka ≅ grilovany kureci maso na tandoor s velmy paliva omacka — 150 Kč"
+            "chicken soup ≅ kureci  cesnek ,maslo s indicky kureni s polevka — 45 Kč",
+            "dal makhni ≅ indicky cocka s maslo a dtradicny curry omacka — 150 Kč",
+            "chicken korma ≅ kureci maso kesu kokos a tradicny korma omacka — 150 Kč",
+            "chicken vindalu ≅ kureci prsa cesnek zazvor rajcata s velmi palivy curry omacka — 150 Kč"
         ]
     }
 }
