@@ -2,13 +2,13 @@
     "6956": {
         "name": "Masný růžek",
         "items": [
-            "0, 25l Česnekový krém s krutony — 30 Kč",
+            "0, 25l Hrachová polévka s opečenou klobásou — 30 Kč",
             "0, 25l Hovězí vývar s kořenovou zeleninou, masem a nudlemi — 30 Kč",
-            "130g Kuřecí KUNG PAO, restované čínské nudle — 169 Kč",
-            "140g Smažené česnekové řízečky z vepřové panenky balené v Panko strouhance, bramborová kaše, okurkový salát — 179 Kč",
-            "130g Steak z vepřové krkovice se šunkou a sázeným vejcem, pečené bramborové půlky, sýrová omáčka — 169 Kč",
-            "150g Kuřecí steak, zeleninové ragů \"\"Ciambotta\"\", pečené brambory Grenaille — 169 Kč",
-            "120g Anglický roastbeef, pečená kořenová zelenina s rozmarýnem, steakové hranolky, dip z dijonské hořčice a medu — 199 Kč",
+            "270g Pečené kuře \"\"ala bažant\"\", jasmínová rýže, salát coleslaw — 169 Kč",
+            "120g Quesadillas plněná kuřecím masem, sýrem cheddar, mexickou chilli salsou, zeleninou, zakysaná smetana a quacamole — 169 Kč",
+            "150g Kuřecí steak v kořeněné jogurtové marinádě, smažené hranolky, tzatziki, rajče, červená cibulka, olivový olej — 169 Kč",
+            "130g Steak z vepřové panenky  grilovaný s parmskou šunkou a červenou paprikou, americké brambory, silná masová štáva, bylinková Gremolata — 179 Kč",
+            "200g Smažený vepřový řízek \"\"PŘES CELÝ TALÍŘ\"\", bramborový salát s majonézou — 179 Kč",
             "250g Domácí bramborové knedlíky plněné uzeným masem, kysané zelí s ořechy a slaninou — 169 Kč"
         ]
     },
@@ -31,10 +31,10 @@
     "sargam": {
         "name": "Sargam 2",
         "items": [
-            "chicken soup ≅ kureci  cesnek ,maslo s indicky kureni s polevka — 45 Kč",
-            "dal makhni ≅ indicky cocka s maslo a dtradicny curry omacka — 150 Kč",
-            "chicken korma ≅ kureci maso kesu kokos a tradicny korma omacka — 150 Kč",
-            "chicken vindalu ≅ kureci prsa cesnek zazvor rajcata s velmi palivy curry omacka — 150 Kč"
+            "fazolova polevka ≅ cerveny fazole maslo zazvor a trtadicny polevka — 45 Kč",
+            "chicken mango ≅ kureci maso a mango s tredicny nepalivy omacka — 150 Kč",
+            "chicken madras ≅ kureci maso rajcata maslo smetana s tradicny paliva omacka — 150 Kč",
+            "vez jalfrezi ≅ cibule paprika brmbory a tradicny nepalivz omacka — 150 Kč"
         ]
     }
 }
