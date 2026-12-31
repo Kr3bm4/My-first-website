@@ -2,14 +2,7 @@
     "6956": {
         "name": "Masný růžek",
         "items": [
-            "0, 25l Hrachová polévka s opečenou klobásou — 30 Kč",
-            "0, 25l Hovězí vývar s kořenovou zeleninou, masem a nudlemi — 30 Kč",
-            "270g Pečené kuře \"\"ala bažant\"\", jasmínová rýže, salát coleslaw — 169 Kč",
-            "120g Quesadillas plněná kuřecím masem, sýrem cheddar, mexickou chilli salsou, zeleninou, zakysaná smetana a quacamole — 169 Kč",
-            "150g Kuřecí steak v kořeněné jogurtové marinádě, smažené hranolky, tzatziki, rajče, červená cibulka, olivový olej — 169 Kč",
-            "130g Steak z vepřové panenky  grilovaný s parmskou šunkou a červenou paprikou, americké brambory, silná masová štáva, bylinková Gremolata — 179 Kč",
-            "200g Smažený vepřový řízek \"\"PŘES CELÝ TALÍŘ\"\", bramborový salát s majonézou — 179 Kč",
-            "250g Domácí bramborové knedlíky plněné uzeným masem, kysané zelí s ořechy a slaninou — 169 Kč"
+            "Pro tento den nebylo zadáno menu. — "
         ]
     },
     "4108": {
@@ -31,10 +24,10 @@
     "sargam": {
         "name": "Sargam 2",
         "items": [
-            "fazolova polevka ≅ cerveny fazole maslo zazvor a trtadicny polevka — 45 Kč",
-            "chicken mango ≅ kureci maso a mango s tredicny nepalivy omacka — 150 Kč",
-            "chicken madras ≅ kureci maso rajcata maslo smetana s tradicny paliva omacka — 150 Kč",
-            "vez jalfrezi ≅ cibule paprika brmbory a tradicny nepalivz omacka — 150 Kč"
+            "dal soup ≅ cocka cesnek zazvor s polevka — 45 Kč",
+            "palak paneer ≅ spenat s indicky syr s tradicny spenatova omacka — 150 Kč",
+            "chicken curry ≅ kureci prsa cesnek zazvor s tradicny curry omacka — 150 Kč",
+            "musterd tikka ≅ grilovany kureci maso s musterd omacka s velmi ostri omacka — 150 Kč"
         ]
     }
 }
